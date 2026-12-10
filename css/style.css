@@ -419,4 +419,114 @@ header .nav-list li a[aria-current="page"] {
   font-size: 14px;
 }
 
-/*
+
+
+/* ==========================================================================
+   指定箇所の中央揃え一括調整（ボタン・About・Menu・Access・Contact）
+   ========================================================================== */
+
+/* 0. 共通：p・画像などのブロック要素を中央基準に整える */
+main .container {
+  text-align: center !important;
+}
+
+main p,
+main figure,
+main img {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* 1. 「メニューをすべて見る」「季節のメニューを見る」ボタン（全ページ共通） */
+.hero-buttons,
+.menu-cta-nav ul,
+.seasonal-tart > .container > div {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.hero-buttons {
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  margin: 16px auto !important;
+}
+
+.menu-cta-nav ul {
+  list-style: none !important;
+  padding: 0 !important;
+  gap: 12px !important;
+  margin: 16px auto !important;
+}
+
+.menu-cta-nav li {
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+
+/* 2. Aboutページ：メイン画像・トップ文章・こだわり・お客様へ */
+.about-hero .hero-inner,
+.about-hero .hero-text,
+.about-hero .hero-description,
+.about-hero .hero-image,
+.about-commitment,
+.commitment-card,
+.commitment-text,
+.about-message,
+.about-message .message-text {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.about-hero .hero-image img,
+.commitment-card img,
+.message-gallery figure,
+.message-gallery img {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.message-gallery {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 12px !important;
+}
+
+/* 3. Menuページ：文章と画像 */
+.menu-page .menu-intro,
+.menu-page .section-description,
+.menu-page .menu-sidebar,
+.menu-page .menu-sidebar-image,
+.menu-page .product-card,
+.menu-page .product-image,
+.menu-page .product-info {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.menu-page .menu-sidebar-image img,
+.menu-page .product-image img {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* 4. Accessページ ＆ Contactページ：メイン画像（.page-hero内の画像） */
+.page-hero .hero-inner,
+.page-hero .hero-image,
+.page-hero img {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.page-hero .hero-inner > div {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+}
